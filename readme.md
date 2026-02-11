@@ -1,3 +1,10 @@
+# Thingy:91 Vibration Sensor Firmware
+
+> **Attribution:** This repository is a fork of [muralipeddi/citylab](https://github.com/muralipeddi/citylab).
+> Original work by [@muralipeddi](https://github.com/muralipeddi). Maintained here for project continuity.
+
+---
+
 # Provisioning New Vibration Sensor Nodes (nRF9160)
 
 This documentation provides a step-by-step guide for provisioning, flashing, and registering a new Thingy:91 device into the AWS-based vibration analysis pipeline. This process ensures secure connectivity to AWS IoT Core, data transmission to S3, and visibility within Amazon Athena and QuickSight.
